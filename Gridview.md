@@ -1,14 +1,13 @@
 # Summary
-[Introduction](https://github.com/Koerty/EmulationStation/wiki/Gridview/#introduction)
+[Introduction](#introduction)
 
-[Roadmap](https://github.com/Koerty/EmulationStation/wiki/Gridview/#roadmap)
+[Roadmap](#roadmap)
 
-[FAQ](https://github.com/Koerty/EmulationStation/wiki/Gridview/#faq)
+[FAQ](#faq)
 
-[Theming syntax](https://github.com/Koerty/EmulationStation/wiki/Gridview/#theming-syntax)
+[Theming syntax](#theming-syntax)
 
-[Ressources](https://github.com/Koerty/EmulationStation/wiki/Gridview/#ressources)
-[Ressources2](#ressources)
+[Ressources](#ressources)
 
 # Introduction
 The grid view is an huge feature for EmulationStation and many points are suggest to discussion (design, implementation, ...) so I created this post to gather all the informations related to the grid view and I will keep it updated accordingly to further developments and discussions.
