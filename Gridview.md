@@ -22,6 +22,25 @@ Shortened status for better readability :
 
 [WAITING REVIEW] -> The pull request is submited and waiting to get reviewed
 
+| / | Status | Description |
+|------|--------|--------|
+| 1. | WAITING REVIEW | Allow swapping between systems using left shoulder and right shoulder
+| 1.1. | WAITING REVIEW | Add a new "Left/Right shoulder" icon for the help system
+| 1.2. | WAITING PREVIOUS PR | Update the others fields of the system help of the grid view (add "select" for options and "x" for random)
+| 2. | WAITING REVIEW | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
+| 3. | IN DEVELOPMENT | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
+| 3.1. | | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
+| 4. | WAITING PREVIOUS PR | Add metadata labels and values (sames as in the detailed view)
+| 5. | | Add a new metadata label and value for the grid view : game title
+| 6. | | Add base theming syntax
+| 7. | | Add new default icon for games without cover
+| 8. | | Add new default icon for folders
+| 9. | | Enable the grid view for users
+| 10. | | Add game title under game cover
+| 11. | | Add dynamic image loader
+| 12. | | Add more animations
+| 13. | | Add navigation sounds
+
 * **_1. [WAITING REVIEW]** Allow swapping between systems using left shoulder and right shoulder
 * **__1.1. [WAITING REVIEW]** Add a new "Left/Right shoulder" icon for the help system
 * **__1.2. [WAITING PREVIOUS PR]** Update the others fields of the system help of the grid view (add "select" for options and "x" for random)
